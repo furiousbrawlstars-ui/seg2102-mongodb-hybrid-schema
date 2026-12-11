@@ -1,0 +1,25 @@
+Schema,Setup,Test case,Expected,Observed,Policy met,session
+Referenced,Collection-level roles,App: read full order (Q1),Allowed,Allowed,True,20261211-041929
+Referenced,Collection-level roles,App: update order status (Q5),Allowed,Allowed,True,20261211-041929
+Referenced,Collection-level roles,Analyst: revenue by category (Q4),Allowed,Allowed,True,20261211-041929
+Referenced,Collection-level roles,Analyst: read customer data,Blocked,Blocked,True,20261211-041929
+Referenced,Collection-level roles,Analyst: update order status (Q5),Blocked,Blocked,True,20261211-041929
+Referenced,Collection-level roles,No login: read orders,Blocked,Blocked,True,20261211-041929
+Hybrid,Collection-level roles,App: read full order (Q1),Allowed,Allowed,True,20261211-041929
+Hybrid,Collection-level roles,App: update order status (Q5),Allowed,Allowed,True,20261211-041929
+Hybrid,Collection-level roles,Analyst: revenue by category (Q4),Allowed,Allowed,True,20261211-041929
+Hybrid,Collection-level roles,Analyst: read customer data,Blocked,Blocked,True,20261211-041929
+Hybrid,Collection-level roles,Analyst: update order status (Q5),Blocked,Blocked,True,20261211-041929
+Hybrid,Collection-level roles,No login: read orders,Blocked,Blocked,True,20261211-041929
+Embedded,Collection-level roles,App: read full order (Q1),Allowed,Allowed,True,20261211-041929
+Embedded,Collection-level roles,App: update order status (Q5),Allowed,Allowed,True,20261211-041929
+Embedded,Collection-level roles,Analyst: revenue by category (Q4),Allowed,Allowed,True,20261211-041929
+Embedded,Collection-level roles,Analyst: read customer data,Blocked,Allowed,False,20261211-041929
+Embedded,Collection-level roles,Analyst: update order status (Q5),Blocked,Blocked,True,20261211-041929
+Embedded,Collection-level roles,No login: read orders,Blocked,Blocked,True,20261211-041929
+Embedded,Roles + view without customer,App: read full order (Q1),Allowed,Allowed,True,20261211-041929
+Embedded,Roles + view without customer,App: update order status (Q5),Allowed,Allowed,True,20261211-041929
+Embedded,Roles + view without customer,Analyst: revenue by category (Q4),Allowed,Allowed,True,20261211-041929
+Embedded,Roles + view without customer,Analyst: read customer data,Blocked,Blocked,True,20261211-041929
+Embedded,Roles + view without customer,Analyst: update order status (Q5),Blocked,Blocked,True,20261211-041929
+Embedded,Roles + view without customer,No login: read orders,Blocked,Blocked,True,20261211-041929

@@ -1,0 +1,2 @@
+session,MongoDB,Storage engine,WiredTiger cache (GB),Python,PyMongo,pandas,matplotlib,CPU,CPU cores,Memory (GB),Disk (GB),OS,Deployment,Read concern,Write concern
+20261211-041929,8.0.40,wiredTiger,5.8,3.13.18,4.20.2,2.2.3,3.10.0,Intel(R) Xeon(R) CPU @ 2.20GHz,2,12.7,108,Ubuntu 24.04.5 LTS,standalone (single server),{},{}
